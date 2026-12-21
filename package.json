@@ -45,7 +45,7 @@
     "url": "git+https://github.com/nielsbosma/avanza-cli.git"
   },
   "dependencies": {
-    "@inquirer/prompts": "^8.7.3",
+    "@inquirer/prompts": "^10.0.1",
     "@napi-rs/keyring": "^2.1.0",
     "commander": "^15.0.0",
     "otpauth": "^9.5.2",
